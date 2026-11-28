@@ -1,0 +1,28 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+._*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary and log files
+*.tmp
+*.bak
+*.log
+logs/
+
+# Python / environment safety
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
