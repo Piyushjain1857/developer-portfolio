@@ -48,3 +48,4 @@ I build practical full-stack web applications, embedded hardware prototypes, and
 - **Lab 4 Presentation Script & Viva Preparation**: [docs/PRESENTATION_SCRIPT.md](docs/PRESENTATION_SCRIPT.md)
 - **Pre-Submission Quality & Manual Verification Checklist**: [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)
 - **Static Portfolio Site Entrypoint**: [index.html](index.html) (`https://piyushjain1857.github.io/developer-portfolio/`)
+# developer-portfolio
