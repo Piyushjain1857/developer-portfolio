@@ -1,3 +1,143 @@
+# Personalised Six-Semester Learning Roadmap
+
+**Name:** Piyush Jain  
+**University:** K.R. Mangalam University  
+**Programme:** B.Tech CSE (Artificial Intelligence & Machine Learning)  
+**Specialisation Track:** Track B — Data Science & AI/ML  
+**Updated:** 30 November 2026
+
+---
+
+## Starting Skill Assessment
+
+| Skill | Rating (1–4) |
+|---|---|
+| Python | 3 |
+| Linux / Bash | 2 |
+| Git / GitHub | 3 |
+| Data Structures and Algorithms | 3 |
+| Databases | 3 |
+| Web Development | 3 |
+
+## Semester 1 — Foundations
+
+- **Academic Subjects:** Python Programming, Digital Electronics, Linear Algebra, Computer Science Fundamentals and Makers Lab.
+- **Core Skills:** Python, C programming, HTML, CSS, JavaScript, Linux and Git/GitHub.
+- **Projects:** CSE103 Lab Portfolio, EMG Controlled Bionic Arm and Developer Portfolio.
+- **Certification Target:** HackerRank Python Basic.
+- **Platforms:** HackerRank, LeetCode and freeCodeCamp.
+- **Weekly Habit:** 5–7 hours of technical self-study.
+- **Academic Target:** Work towards a 10.00 SGPA.
+
+## Semester 2 — Core Computer Science
+
+- **Academic Focus:** Data Structures, Object-Oriented Programming and Engineering Mathematics.
+- **Core Skills:** Arrays, linked lists, stacks, queues, trees and recursion.
+- **Languages:** Python OOP and C++ fundamentals.
+- **Project:** DSA Implementation Repository containing at least five data structures.
+- **Certification Target:** NPTEL Python Programming, subject to availability.
+- **Coding Target:** Solve 50 additional LeetCode problems.
+
+## Semester 3 — Intermediate Development
+
+- **Academic Focus:** Database Management Systems, Computer Networks and Operating Systems.
+- **Core Skills:** PostgreSQL, MySQL, SQL joins, indexing and JavaScript.
+- **Development:** React.js, Node.js and Express.js.
+- **Project:** Student Record Management System with PostgreSQL.
+- **Certification Target:** HackerRank SQL Basic.
+- **Platforms:** HackerRank SQL and freeCodeCamp.
+
+## Semester 4 — Advanced Development
+
+- **Academic Focus:** Design and Analysis of Algorithms, Software Engineering, Probability and Statistics.
+- **Core Skills:** REST APIs, authentication, Flask, FastAPI and cloud deployment.
+- **Projects:** AI-powered CV Analyzer and Smart Infrastructure Monitoring System.
+- **Certification Target:** AWS Cloud Practitioner Essentials training.
+- **Coding Target:** Solve 30 additional LeetCode Medium problems.
+- **Career Target:** Begin applying for technical internships.
+
+## Semester 5 — AI & Machine Learning Specialisation
+
+**Selected Track: Track B — Data Science & AI/ML**
+
+- **Academic Focus:** Artificial Intelligence, Machine Learning and Data Science.
+- **Core Skills:** NumPy, Pandas, Matplotlib, Scikit-learn and Jupyter Notebook.
+- **Advanced Skills:** TensorFlow, PyTorch and Generative AI fundamentals.
+- **Project 1:** AI-powered personalised learning assistant.
+- **Project 2:** Machine learning-based infrastructure issue prediction system.
+- **Certification Target:** NPTEL Machine Learning or a recognised AI/ML certification.
+- **Platforms:** Kaggle, Google Colab and Hugging Face.
+- **Internship Target:** Complete a two-month AI/ML or software development internship.
+
+## Semester 6 — Industry Ready
+
+- **Academic Focus:** Deep Learning, Natural Language Processing and Applied AI.
+- **Core Skills:** Model deployment, MLOps fundamentals, Docker and CI/CD.
+- **Capstone Project:** Build an industry-oriented AI application with a team of 3–4 members.
+- **Resume:** Include relevant projects, internship experience and certifications.
+- **Portfolio:** Maintain at least six high-quality pinned GitHub repositories.
+- **Interview Preparation:** DSA revision, system design fundamentals and mock interviews.
+- **Career Target:** Secure an internship, placement opportunity or strong off-campus interview pipeline.
+
+---
+
+## Personal Project Idea — PJ Study AI
+
+Develop an AI-powered educational platform that provides students with:
+
+- Personalised study recommendations.
+- AI-generated quizzes.
+- Academic notes management.
+- Intelligent doubt-solving assistance.
+- Student performance analytics.
+- Automated learning roadmaps.
+
+**Technology Stack:** React.js, Node.js, Express.js, PostgreSQL, Python and Generative AI.
+
+## Three Monthly Targets
+
+### December 2026
+
+- Complete CSE103 lab assignments.
+- Attempt HackerRank Python Basic certification.
+- Prepare thoroughly for semester examinations.
+
+### January 2027
+
+- Solve 30 additional DSA problems.
+- Complete one full-stack personal project.
+- Improve GitHub documentation and project READMEs.
+
+### February 2027
+
+- Implement five fundamental data structures.
+- Learn NumPy and Pandas fundamentals.
+- Build one beginner-level data analysis project.
+
+## Faculty Mentorship
+
+**Proposed Mentor:** Mr. Vaidik Chakraborty.
+
+I plan to approach him for guidance on technical projects, professional development and internship preparation.
+
+---
+
+## Key Milestones
+
+| Semester | Target |
+|---|---|
+| Semester 1 | Complete lab portfolio and attempt Python certification |
+| Semester 2 | DSA repository and stronger programming fundamentals |
+| Semester 3 | Database project and SQL certification |
+| Semester 4 | Full-stack AI application and internship applications |
+| Semester 5 | Two AI/ML projects and technical internship |
+| Semester 6 | Industry-ready capstone and career preparation |
+
+## Long-Term Career Goal
+
+Become a skilled AI/ML Engineer and Full-Stack Developer capable of building scalable, intelligent and practical software solutions.
+
+This roadmap will be reviewed and updated at the beginning of every semester.
 # Personalised Six-Semester Learning Roadmap (CSE103 Lab 4 — Question 4.5)
 
 **Student**: Piyush Jain | **Roll No.**: `2601730208` | **Section**: B | **Batch**: `2026–2030`  
